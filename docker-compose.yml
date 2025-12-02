@@ -5,7 +5,7 @@ services:
     build: .
     container_name: api_app
     ports:
-      - "3000:3000"
+      - "4000:3000"
 
   nginx:
     image: nginx:latest
